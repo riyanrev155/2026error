@@ -6,6 +6,13 @@
     "password": "admin",
     "expiresAt": "2026-08-25",
     "allowOffline": false
+  },
+{
+    "id": "e736ced7622934a1",
+    "username": "adit",
+    "password": "adit",
+    "expiresAt": "2026-08-25",
+    "allowOffline": false
   }
 
    ]
